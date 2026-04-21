@@ -1,0 +1,35 @@
+<!--
+  REPORT CARD POPUP
+  Shows a summary of tool results. Users can print, email, or close.
+  The results area is filled in by JavaScript when a tool finishes.
+-->
+<div id="report-overlay" role="dialog" aria-modal="true" aria-labelledby="report-title" hidden>
+  <div class="popup-content report-card">
+
+    <div class="popup-body-scroll report-card-scroll">
+    <h2 id="report-title">Security Report Card</h2>
+    <p id="report-tool-name"></p>
+    <hr>
+
+    <div id="report-results" aria-live="polite">
+      <!-- Dynamically populated with tool results -->
+    </div>
+    </div>
+
+    <hr>
+
+    <div class="popup-actions">
+      <button type="button" id="report-print-btn">Print Report</button>
+      <button type="button" id="report-email-btn">Email Report</button>
+      <button type="button" id="report-close-btn">Close</button>
+    </div>
+
+    <fieldset id="report-email-form" hidden>
+      <legend>Send Report via Email</legend>
+      <label for="report-email-input">Email address</label>
+      <input type="email" id="report-email-input" placeholder="your@email.com" autocomplete="email">
+      <button type="button" id="report-send-btn">Send</button>
+    </fieldset>
+
+  </div>
+</div>

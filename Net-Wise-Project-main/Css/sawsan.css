@@ -1,0 +1,267 @@
+/* ============================================
+   SAWSAN PAGE STYLES — Password strength checker
+   ============================================ */
+
+#sawsan-header {
+  max-width: 880px;
+  margin: 36px auto 32px;
+  padding: 56px 32px 36px;
+  background: linear-gradient(180deg, rgba(23, 162, 184, 0.08) 0%, transparent 100%);
+  border-radius: var(--radius-lg);
+  text-align: center;
+  position: relative;
+}
+
+.sawsan-icon-circle {
+  width: 84px;
+  height: 84px;
+  margin: 0 auto 18px;
+  background-color: var(--tool-sawsan);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 6px 18px rgba(23, 162, 184, 0.18), inset 0 -4px 0 rgba(255, 255, 255, 0.06);
+  border: 6px solid rgba(255, 255, 255, 0.06);
+}
+
+.sawsan-icon-circle img {
+  width: 44px;
+  height: 44px;
+  object-fit: contain;
+}
+
+#sawsan-header h1 {
+  margin: 12px 0 6px;
+  font-size: 32px;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  color: var(--color-dark);
+  font-weight: 700;
+}
+
+#sawsan-header h2 {
+  margin: 0 0 12px;
+  font-size: 18px;
+  color: var(--color-text);
+  font-weight: 600;
+}
+
+#sawsan-header p {
+  margin: 0 auto;
+  max-width: 640px;
+  color: var(--color-text-light);
+  font-size: 15px;
+  line-height: 1.6;
+  padding-top: 6px;
+}
+
+#sawsan-header code {
+  font-size: 0.9em;
+  padding: 0.1em 0.35em;
+  border-radius: 4px;
+  background-color: var(--tool-sawsan-light);
+  color: var(--color-dark);
+}
+
+#sawsan-tool-area {
+  max-width: 880px;
+  margin: 0 auto 56px;
+  padding: 0 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+/* Card sections (titles inside the card, not fieldset legends) */
+.sawsan-card,
+#password-checker,
+#breach-checker {
+  margin: 0;
+  background-color: var(--color-white);
+  border-radius: 12px;
+  border: 1px solid var(--color-border);
+  padding: 22px 24px 24px;
+  box-shadow: var(--shadow-sm);
+  text-align: left;
+}
+
+.sawsan-card__title {
+  margin: 0 0 14px;
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--color-dark);
+  line-height: 1.25;
+}
+
+#password-checker > p {
+  font-size: 14px;
+  color: var(--color-text-light);
+  line-height: 1.6;
+  margin: 0 0 18px;
+}
+
+.sawsan-password-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+  align-items: stretch;
+  margin-bottom: var(--space-md);
+}
+
+.sawsan-password-row label[for="password-input"] {
+  flex: 1 0 100%;
+  font-weight: 600;
+  font-size: var(--font-size-sm);
+  color: var(--color-dark);
+}
+
+#password-input {
+  flex: 1 1 200px;
+  min-width: 0;
+  padding: var(--space-sm) var(--space-md);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  font-size: var(--font-size-base);
+}
+
+#password-input:focus {
+  outline: none;
+  border-color: var(--tool-sawsan);
+  box-shadow: 0 0 0 3px rgba(23, 162, 184, 0.2);
+}
+
+#password-toggle-btn,
+#password-check-btn {
+  padding: 12px 18px;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  border: none;
+  white-space: nowrap;
+}
+
+#password-toggle-btn {
+  background-color: var(--color-white);
+  color: var(--tool-sawsan);
+  border: 2px solid var(--tool-sawsan);
+}
+
+#password-toggle-btn:hover,
+#password-toggle-btn:focus {
+  background-color: rgba(23, 162, 184, 0.08);
+}
+
+#password-check-btn {
+  background-color: var(--tool-sawsan);
+  color: var(--color-white);
+  box-shadow: 0 4px 12px rgba(23, 162, 184, 0.2);
+}
+
+#password-check-btn:hover,
+#password-check-btn:focus {
+  filter: brightness(0.95);
+}
+
+.sawsan-strength-hint {
+  font-size: 13px;
+  color: var(--color-text-light);
+  margin: 0 0 8px;
+}
+
+#password-strength-meter {
+  margin-bottom: var(--space-md);
+}
+
+.sawsan-strength__track {
+  height: 8px;
+  border-radius: 999px;
+  background-color: var(--color-border);
+  overflow: hidden;
+}
+
+.sawsan-strength__fill {
+  height: 100%;
+  width: 0%;
+  border-radius: 999px;
+  transition: width 0.2s ease, background-color 0.2s ease;
+  background-color: var(--color-text-light);
+}
+
+.sawsan-strength--none .sawsan-strength__fill {
+  width: 0%;
+  background-color: var(--color-text-light);
+}
+
+.sawsan-strength--weak .sawsan-strength__fill {
+  background-color: var(--color-danger);
+}
+
+.sawsan-strength--medium .sawsan-strength__fill {
+  background-color: var(--color-warning);
+}
+
+.sawsan-strength--strong .sawsan-strength__fill {
+  background-color: var(--color-success);
+}
+
+.sawsan-strength--verystrong .sawsan-strength__fill {
+  background-color: var(--color-success);
+  box-shadow: 0 0 0 1px rgba(11, 164, 132, 0.35);
+}
+
+.sawsan-strength__label {
+  margin: 8px 0 0;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.sawsan-verdict {
+  margin-top: 4px;
+  padding: 14px 16px;
+  border-radius: var(--radius-md);
+  font-size: 15px;
+  line-height: 1.5;
+  border: 1px solid transparent;
+}
+
+.sawsan-verdict--empty {
+  display: none;
+}
+
+.sawsan-verdict--denied {
+  display: block;
+  color: var(--color-danger);
+  background-color: rgba(220, 53, 69, 0.06);
+  border-color: rgba(220, 53, 69, 0.2);
+}
+
+.sawsan-verdict--approved {
+  display: block;
+  color: var(--color-success);
+  background-color: rgba(11, 164, 132, 0.08);
+  border-color: rgba(11, 164, 132, 0.2);
+}
+
+.sawsan-verdict--error {
+  display: block;
+  color: var(--color-danger);
+  background-color: rgba(220, 53, 69, 0.06);
+  border-color: rgba(220, 53, 69, 0.15);
+}
+
+#breach-checker .sawsan-breach-intro {
+  font-size: 14px;
+  color: var(--color-text-light);
+  line-height: 1.6;
+  margin: 0 0 var(--space-lg);
+}
+
+#breach-checker .sawsan-breach-cta {
+  display: inline-flex;
+  align-self: flex-start;
+  margin-top: 0;
+  text-decoration: none;
+}

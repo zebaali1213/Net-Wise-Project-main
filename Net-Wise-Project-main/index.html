@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<!--
+  ============================================
+  NETWISE HOME PAGE
+  ============================================
+  This is the main landing page visitors see first.
+  It introduces the five security tools and links to each one.
+  ============================================
+-->
+<html lang="en">
+
+<head>
+    <!-- Page setup: tells the browser how to display text and fit the screen -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script>
+      (function () {
+        try {
+          if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+            document.documentElement.classList.add('page-enter-pending');
+          }
+        } catch (_) {}
+      })();
+    </script>
+    <meta name="description" content="NetWise — Simple, interactive cybersecurity tools for home users and small businesses.">
+    <title>NetWise — Your Cybersecurity Toolkit</title>
+    <!-- Styles: the look and feel of the page -->
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/home.css">
+    <!-- GSAP: homepage also loads ScrollTrigger for scroll-based reveals -->
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+    <!-- Scripts: add behaviour (e.g. the cookie consent popup) -->
+    <script src="js/global.js" defer></script>
+    <script src="js/home.js" defer></script>
+</head>
+
+<body class="page-home">
+
+  <!-- Cookie / Privacy consent: appears first so users can accept before using the site -->
+    <div id="gdpr-container"></div>
+
+  <!-- Top bar with logo and links to all five tools -->
+    <div id="nav-container">
+        <header role="banner">
+            <nav aria-label="Main navigation">
+                <a href="index.html" class="nav-logo">
+                <img src="images/logo.png" alt="NetWise" width="32" height="32">
+                <span>NetWise</span>
+                </a>
+
+                <!-- List of tool links: each takes you to a different security tool -->
+                <ul class="nav-links">
+                    <li>
+                      <a href="zeba.html">
+                        <span class="nav-icon nav-icon--zeba" aria-hidden="true">
+                          <svg viewBox="0 0 640 640" xmlns="http://www.w3.org/2000/svg">
+                            <g transform="matrix(1,0,0,1,-6,1)">
+                              <path d="M482.4,221.9C517.7,213.6 544,181.9 544,144C544,99.8 508.2,64 464,64C420.6,64 385.3,98.5 384,141.5L200.2,215.1C185.7,200.8 165.9,192 144,192C99.8,192 64,227.8 64,272C64,316.2 99.8,352 144,352C156.2,352 167.8,349.3 178.1,344.4L323.7,471.8C321.3,479.4 320,487.6 320,496C320,540.2 355.8,576 400,576C444.2,576 480,540.2 480,496C480,468.3 466,443.9 444.6,429.6L482.4,221.9ZM220.3,296.2C222.5,289.3 223.8,282 224,274.5L407.8,201C411.4,204.5 415.2,207.7 419.4,210.5L381.6,418.1C376.1,419.4 370.8,421.2 365.8,423.6L220.3,296.2Z" />
+                            </g>
+                          </svg>
+                        </span>
+                        <span>Network</span>
+                      </a>
+                    </li>
+                    <li>
+                      <a href="telma.html">
+                        <span class="nav-icon nav-icon--telma" aria-hidden="true">
+                          <svg viewBox="0 0 481 510" xmlns="http://www.w3.org/2000/svg">
+                            <g transform="matrix(1,0,0,1,-80.099545,-64)">
+                              <path d="M320,64C324.6,64 329.2,65 333.4,66.9L521.8,146.8C543.8,156.1 560.2,177.8 560.1,204C559.6,303.2 518.8,484.7 346.5,567.2C329.8,575.2 310.4,575.2 293.7,567.2C121.3,484.7 80.6,303.2 80.1,204C80,177.8 96.4,156.1 118.4,146.8L306.7,66.9C310.9,65 315.4,64 320,64Z" />
+                            </g>
+                          </svg>
+                        </span>
+                        <span>Hardening</span>
+                      </a>
+                    </li>
+                    <li>
+                      <a href="sawsan.html">
+                        <span class="nav-icon nav-icon--sawsan" aria-hidden="true">
+                          <svg viewBox="0 0 384 544" xmlns="http://www.w3.org/2000/svg">
+                            <g transform="matrix(1,0,0,1,-128,-32)">
+                              <path d="M256,160L256,224L384,224L384,160C384,124.7 355.3,96 320,96C284.7,96 256,124.7 256,160ZM192,224L192,160C192,89.3 249.3,32 320,32C390.7,32 448,89.3 448,160L448,224C483.3,224 512,252.7 512,288L512,512C512,547.3 483.3,576 448,576L192,576C156.7,576 128,547.3 128,512L128,288C128,252.7 156.7,224 192,224Z" />
+                            </g>
+                          </svg>
+                        </span>
+                        <span>Password</span>
+                      </a>
+                    </li>
+                    <li>
+                      <a href="priscila.html">
+                        <span class="nav-icon nav-icon--priscila" aria-hidden="true">
+                          <svg viewBox="0 0 640 640" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M320,64C334.7,64 348.2,72.1 355.2,85L571.2,485C577.9,497.4 577.6,512.4 570.4,524.5C563.2,536.6 550.1,544 536,544L104,544C89.9,544 76.8,536.6 69.6,524.5C62.4,512.4 62.1,497.4 68.8,485L284.8,85C291.8,72.1 305.3,64 320,64ZM320,416C302.3,416 288,430.3 288,448C288,465.7 302.3,480 320,480C337.7,480 352,465.7 352,448C352,430.3 337.7,416 320,416ZM320,224C301.8,224 287.3,239.5 288.6,257.7L296,361.7C296.9,374.2 307.4,384 319.9,384C332.5,384 342.9,374.3 343.8,361.7L351.2,257.7C352.5,239.5 338.1,224 319.8,224L320,224Z" />
+                          </svg>
+                        </span>
+                        <span>Vulnerability</span>
+                      </a>
+                    </li>
+                    <li>
+                      <a href="phishing.html">
+                        <span class="nav-icon nav-icon--phishing" aria-hidden="true">
+                          <svg viewBox="0 0 512 384" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+                            <g transform="matrix(1,0,0,1,-64,-128)">
+                              <path d="M125.4,128C91.5,128 64,155.5 64,189.4C64,190.3 64,191.1 64.1,192L64,192L64,448C64,483.3 92.7,512 128,512L512,512C547.3,512 576,483.3 576,448L576,192L575.9,192C575.9,191.1 576,190.3 576,189.4C576,155.5 548.5,128 514.6,128L125.4,128ZM528,256.3L528,448C528,456.8 520.8,464 512,464L128,464C119.2,464 112,456.8 112,448L112,256.3L266.8,373.7C298.2,397.6 341.7,397.6 373.2,373.7L528,256.3ZM112,189.4C112,182 118,176 125.4,176L514.6,176C522,176 528,182 528,189.4C528,193.6 526,197.6 522.7,200.1L344.2,335.5C329.9,346.3 310.1,346.3 295.8,335.5L117.3,200.1C114,197.6 112,193.6 112,189.4Z" />
+                            </g>
+                          </svg>
+                        </span>
+                        <span>Phishing Quiz</span>
+                      </a>
+                    </li>
+                </ul>
+            </nav>
+        </header>
+  
+    </div>
+
+  <!-- Main page content (everything below the top bar) -->
+    <main id="main-content">
+
+        <!-- Hero: brand band + wave into trust ribbon (wireframe) -->
+        <section id="hero" aria-labelledby="hero-heading">
+            <div class="hero-inner">
+                <h1 id="hero-heading">Your Cybersecurity Toolkit</h1>
+                <p>Simple, interactive tools to help you understand security risks and protect your digital life.</p>
+                <div class="hero-actions">
+                    <a href="zeba.html" class="btn-hero btn-hero--solid">Get Started</a>
+                    <a href="#tools-overview" class="btn-hero btn-hero--outline">Explore Tools</a>
+                </div>
+            </div>
+            <div class="hero-wave" aria-hidden="true">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 48" preserveAspectRatio="none" focusable="false">
+                    <path fill="#ffffff" d="M0,24 C180,8 360,40 540,22 C720,4 900,36 1080,26 C1260,16 1350,28 1440,18 L1440,48 L0,48 Z"/>
+                </svg>
+            </div>
+        </section>
+
+        <!-- Short list of why NetWise is trustworthy (easy, private, etc.) -->
+        <section id="trust-indicators" aria-labelledby="trust-heading">
+            <h2 id="trust-heading" class="visually-hidden">Why Choose NetWise</h2>
+            <ul>
+                <li>Easy to use — No technical knowledge required</li>
+                <li>Privacy-focused — Your data stays safe</li>
+                <li>Actionable guidance — Clear, practical recommendations</li>
+                <li>Educational — Learn while you protect yourself</li>
+            </ul>
+        </section>
+
+        <!-- Cards for each of the five tools — click to open that tool -->
+        <section id="tools-overview" aria-labelledby="tools-heading">
+            <h2 id="tools-heading">Five Tools, One Goal: Your Digital Safety</h2>
+            <p>Each tool addresses a different aspect of everyday digital security, providing personalised guidance without overwhelming technical detail.</p>
+
+            <div class="tools-grid">
+
+                <article class="tool-card tool-card--zeba">
+                    <div class="tool-card__icon" aria-hidden="true">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" focusable="false"><path d="M4 10v4h4v-4H4zm6 0v4h4v-4h-4zm6 0v4h4v-4h-4zM4 16v4h4v-4H4zm6 0v4h4v-4h-4zm6 0v4h4v-4h-4zM4 4v4h4V4H4zm6 0v4h4V4h-4zm6 0v4h4V4h-4z"/></svg>
+                    </div>
+                    <h3>Network Security Scanner</h3>
+                    <p class="tool-card__tagline">See what is on your network.</p>
+                    <p class="tool-card__desc">Scan your home network for connected devices and identify potential security risks.</p>
+                    <a class="tool-card__link" href="zeba.html">Launch Tool <span aria-hidden="true">&rarr;</span></a>
+                </article>
+
+                <article class="tool-card tool-card--telma">
+                    <div class="tool-card__icon" aria-hidden="true">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" focusable="false"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z"/></svg>
+                    </div>
+                    <h3>Device Hardening</h3>
+                    <p class="tool-card__tagline">Harden settings step by step.</p>
+                    <p class="tool-card__desc">Strengthen your device and network security with guided configuration checks.</p>
+                    <a class="tool-card__link" href="telma.html">Launch Tool <span aria-hidden="true">&rarr;</span></a>
+                </article>
+
+                <article class="tool-card tool-card--sawsan">
+                    <div class="tool-card__icon" aria-hidden="true">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" focusable="false"><path d="M18 8h-1V6c0-2.76-2.24-5-5-5S7 3.24 7 6v2H6c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V10c0-1.1-.9-2-2-2zm-6 9c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2zm3.1-9H8.9V6c0-1.71 1.39-3.1 3.1-3.1 1.71 0 3.1 1.39 3.1 3.1v2z"/></svg>
+                    </div>
+                    <h3>Password &amp; Breach Checker</h3>
+                    <p class="tool-card__tagline">Strong passwords, safer accounts.</p>
+                    <p class="tool-card__desc">Check password strength and see if your email appears in known data breaches.</p>
+                    <a class="tool-card__link" href="sawsan.html">Launch Tool <span aria-hidden="true">&rarr;</span></a>
+                </article>
+
+                <article class="tool-card tool-card--priscila">
+                    <div class="tool-card__icon" aria-hidden="true">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" focusable="false"><path d="M1 21h22L12 2 1 21zm12-3h-2v-2h2v2zm0-4h-2v-4h2v4z"/></svg>
+                    </div>
+                    <h3>Vulnerability Assessment</h3>
+                    <p class="tool-card__tagline">Spot common weak points early.</p>
+                    <p class="tool-card__desc">Get a simple security assessment of your device and learn about potential risks.</p>
+                    <a class="tool-card__link" href="priscila.html">Launch Tool <span aria-hidden="true">&rarr;</span></a>
+                </article>
+
+                <article class="tool-card tool-card--phishing">
+                    <div class="tool-card__icon" aria-hidden="true">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" focusable="false"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
+                    </div>
+                    <h3>Phishing Awareness Quiz</h3>
+                    <p class="tool-card__tagline">Train your eye for fake messages.</p>
+                    <p class="tool-card__desc">Test and improve your ability to recognise phishing attempts and scams.</p>
+                    <a class="tool-card__link" href="phishing.html">Take quiz <span aria-hidden="true">&rarr;</span></a>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Explains who NetWise is for (home users, students, etc.) -->
+        <section id="built-for-everyone" aria-labelledby="everyone-heading">
+            <svg class="built-for__shield" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 481 510" aria-hidden="true" focusable="false">
+                <g transform="matrix(1,0,0,1,-80.099545,-64)">
+                    <path fill="currentColor" d="M320,64C324.6,64 329.2,65 333.4,66.9L521.8,146.8C543.8,156.1 560.2,177.8 560.1,204C559.6,303.2 518.8,484.7 346.5,567.2C329.8,575.2 310.4,575.2 293.7,567.2C121.3,484.7 80.6,303.2 80.1,204C80,177.8 96.4,156.1 118.4,146.8L306.7,66.9C310.9,65 315.4,64 320,64Z"/>
+                </g>
+            </svg>
+            <h2 id="everyone-heading">Built for Everyone</h2>
+            <p>Cybersecurity doesn't have to be complicated. NetWise was created to bridge the gap between technical security concepts and the needs of everyday users — whether you're a home user, small business owner, student, or someone who simply wants to stay safer online.</p>
+            <p>Our tools combine practical security checks with clear educational content, helping you understand not just what to do, but why it matters.</p>
+        </section>
+
+        <!-- Final prompt to start using the tools -->
+        <section id="cta-section" aria-labelledby="cta-heading">
+            <h2 id="cta-heading">Ready to Improve Your Digital Security?</h2>
+            <p>Start with any tool and take control of your online safety today.</p>
+            <a href="zeba.html" class="btn-hero btn-hero--solid">Start Your First Scan</a>
+        </section>
+
+    </main>
+
+  <!-- Bottom of page: logo, tool links, about text, copyright -->
+  <div id="footer-container">
+    <footer role="contentinfo">
+  <div class="footer-grid">
+
+    <div class="footer-brand">
+      <a href="index.html" class="nav-logo">
+        <img src="images/logo.png" alt="NetWise" width="32" height="32">
+        <span>NetWise</span>
+      </a>
+      <p>Empowering everyday users with accessible cybersecurity tools and knowledge.</p>
+    </div>
+
+    <nav aria-label="Footer navigation">
+      <h4>Tools</h4>
+      <ul>
+        <li><a href="zeba.html">Network Scanner</a></li>
+        <li><a href="telma.html">Device Hardening</a></li>
+        <li><a href="sawsan.html">Password Checker</a></li>
+        <li><a href="priscila.html">Vulnerability Check</a></li>
+      </ul>
+    </nav>
+
+    <div class="footer-about">
+      <h4><a href="about.html">About</a></h4>
+      <p>NetWise provides simple, interactive cybersecurity tools designed for home users and small businesses.</p>
+      <p><small>&copy; 2026 NetWise. All rights reserved.</small></p>
+    </div>
+
+  </div>
+</footer>
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,357 @@
+/* ============================================
+   PRISCILA PAGE STYLES — Vulnerability Assessment
+   ============================================
+   Layout and look for the Priscila tool page.
+   ============================================ */
+
+/* Title area at top of the page */
+#priscila-header {
+  max-width: 880px;
+  margin: 36px auto 32px;
+  padding: 56px 32px 36px; /* match zeba header spacing */
+  background: linear-gradient(180deg, rgba(11,164,132,0.05) 0%, transparent 100%);
+  border-radius: var(--radius-lg);
+  text-align: center;
+  position: relative;
+}
+
+/* Icon circle with emoji placeholder (mirrors zeba icon circle) */
+.priscila-icon-circle {
+  width: 84px;
+  height: 84px;
+  margin: 0 auto 18px;
+  background-color: var(--tool-priscila);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 6px 18px rgba(11,164,132,0.10), inset 0 -4px 0 rgba(255,255,255,0.06);
+  border: 6px solid rgba(255,255,255,0.06);
+}
+
+.priscila-icon-circle img {
+  width: 44px;
+  height: 44px;
+}
+
+/* Title + subtitle */
+#priscila-header h1 {
+  margin: 12px 0 6px;
+  font-size: 32px;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  color: var(--color-dark);
+  font-weight: 700;
+}
+
+#priscila-header h2 {
+  margin: 0 0 12px;
+  font-size: 18px;
+  color: var(--color-text);
+  font-weight: 600;
+}
+
+#priscila-header p {
+  margin: 0 auto;
+  max-width: 640px;
+  color: var(--color-text-light);
+  font-size: 15px;
+  line-height: 1.6;
+  padding-top: 6px;
+}
+
+/* Tool area container (start button & results) */
+#priscila-tool-area {
+  max-width: 880px;
+  margin: 0 auto 56px;
+  padding: 0 32px;
+  text-align: center;
+}
+
+/* Primary CTA */
+#priscila-start-btn {
+  display: inline-block;
+  margin: 28px 0 0; /* same vertical spacing as zeba CTA */
+  padding: 14px 28px;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--color-white);
+  background-color: var(--tool-priscila);
+  border-radius: 12px;
+  border: none;
+  box-shadow: 0 6px 14px rgba(11,164,132,0.10);
+  transition: transform var(--transition-fast), box-shadow var(--transition-fast), filter var(--transition-fast);
+}
+
+#priscila-start-btn:hover,
+#priscila-start-btn:focus {
+  filter: brightness(0.92);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 22px rgba(11,164,132,0.14);
+}
+
+/* Results card */
+#priscila-results {
+  margin-top: 28px;
+  text-align: left;
+  background-color: var(--color-white);
+  border-radius: 12px;
+  border: 1px solid var(--color-border);
+  padding: 22px;
+  box-shadow: var(--shadow-sm);
+}
+
+#priscila-results h3 {
+  margin: 0 0 14px;
+  font-size: 18px;
+  color: var(--color-dark);
+  font-weight: 700;
+}
+
+#priscila-results-content {
+  display: block;
+  min-height: 120px;
+  font-size: 15px;
+  color: var(--color-text);
+  line-height: 1.5;
+}
+
+/* Row + badge styles */
+#priscila-results-content .device-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 14px;
+  border-radius: 8px;
+  border: 1px solid rgba(0, 0, 0, 0.03);
+  background: linear-gradient(180deg, rgba(242,242,243,0.4) 0%, rgba(255,255,255,0) 100%);
+  margin-bottom: 10px;
+}
+
+#priscila-results-content .device-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+#priscila-results-content .device-name {
+  font-weight: 700;
+  color: var(--color-dark);
+  font-size: 15px;
+}
+
+#priscila-results-content .device-ip {
+  font-size: 13px;
+  color: var(--color-text-light);
+}
+
+.device-status {
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 700;
+  display: inline-block;
+  min-width: 72px;
+  text-align: center;
+}
+
+.device-status--ok {
+  color: var(--color-success);
+  background-color: rgba(11,164,132,0.08);
+  border: 1px solid rgba(11,164,132,0.12);
+}
+
+.device-status--warn {
+  color: var(--color-warning);
+  background-color: rgba(245,214,92,0.08);
+  border: 1px solid rgba(245,214,92,0.12);
+}
+
+.device-status--danger {
+  color: var(--color-danger);
+  background-color: rgba(220,53,69,0.06);
+  border: 1px solid rgba(220,53,69,0.12);
+}
+
+/* Report button — outlined pill */
+#priscila-report-btn {
+  margin-top: 18px;
+  padding: 10px 20px;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--tool-priscila);
+  background: transparent;
+  border: 2px solid var(--tool-priscila);
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color var(--transition-fast), color var(--transition-fast);
+}
+
+#priscila-report-btn:hover,
+#priscila-report-btn:focus {
+  background-color: var(--tool-priscila);
+  color: var(--color-white);
+}
+
+/* Confirmation popup — overlay shell in global.css */
+#priscila-popup .popup-content {
+  width: 100%;
+  max-width: 560px;
+  background-color: var(--color-white);
+  border-radius: 14px;
+  padding: 28px 28px 20px;
+  box-shadow: var(--shadow-lg);
+  text-align: left;
+}
+
+#priscila-popup h3 {
+  margin: 0 0 8px;
+  font-size: clamp(1rem, 2.5vw, 1.25rem);
+  color: var(--color-dark);
+  font-weight: 700;
+}
+
+#priscila-popup p {
+  margin: 0 0 12px;
+  color: var(--color-text);
+  font-size: clamp(0.8125rem, 2vw, 0.875rem);
+  line-height: 1.6;
+}
+
+#priscila-popup .popup-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 14px;
+}
+
+#priscila-confirm-btn {
+  background-color: var(--tool-priscila);
+  color: var(--color-white);
+  border-radius: 10px;
+  padding: 10px 18px;
+  border: none;
+  font-weight: 700;
+}
+
+#priscila-cancel-btn {
+  background-color: transparent;
+  color: var(--color-dark);
+  border-radius: 10px;
+  padding: 10px 18px;
+  border: 2px solid var(--color-border);
+}
+
+@media (max-width: 768px) {
+  #priscila-header {
+    padding: 36px 20px 24px;
+    margin: 24px auto 24px;
+  }
+
+  #priscila-start-btn {
+    padding: 12px 22px;
+    font-size: 15px;
+  }
+
+  #priscila-results {
+    padding: 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  #priscila-header {
+    padding: 26px 18px 18px;
+  }
+
+  #priscila-header h1 {
+    font-size: 22px;
+  }
+
+  #priscila-header h2 {
+    font-size: 15px;
+  }
+
+  #priscila-header p {
+    font-size: 13px;
+    max-width: 320px;
+  }
+
+  #priscila-start-btn,
+  #priscila-report-btn {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px;
+  }
+
+  #priscila-popup .popup-content {
+    padding: 20px;
+  }
+
+  #priscila-results-content .device-row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+/* ----------------------------------------
+   PRISCILA RESULTS POPUP (Zeba-style) — overlay in global.css
+   ---------------------------------------- */
+#priscila-results-popup .popup-content {
+  width: 100%;
+  max-width: 560px;
+  background-color: var(--color-white);
+  border-radius: 14px;
+  padding: 28px 28px 20px;
+  box-shadow: var(--shadow-lg);
+  text-align: left;
+}
+
+#priscila-results-popup h3 {
+  margin: 0 0 8px;
+  font-size: clamp(1rem, 2.5vw, 1.25rem);
+  color: var(--color-dark);
+  font-weight: 700;
+}
+
+.priscila-loading-text {
+  margin: 0;
+  font-size: 16px;
+  color: var(--color-text);
+}
+
+#priscila-results-popup .popup-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 14px;
+}
+
+/* ----------------------------------------
+   Indeterminate progress bar (tool overlay)
+   ---------------------------------------- */
+.tool-running-progress {
+  margin: var(--space-lg) auto 0;
+  width: 100%;
+  max-width: 380px;
+  height: 10px;
+  border-radius: 999px;
+  background-color: rgba(255, 255, 255, 0.35);
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+}
+
+.tool-running-progress-bar {
+  height: 100%;
+  width: 0%;
+  border-radius: 999px;
+  background: linear-gradient(90deg,
+    rgba(33, 126, 170, 0.35),
+    rgba(11, 164, 132, 0.65),
+    rgba(245, 214, 92, 0.75),
+    rgba(33, 126, 170, 0.35)
+  );
+  transition: width 180ms ease-out;
+}
+

@@ -1,0 +1,36 @@
+<!--
+  PHISHING QUIZ WELCOME POPUP
+  Shown when the user first loads the quiz page.
+  Explains how the interactive quiz works before they begin.
+-->
+<div id="quiz-welcome-overlay" class="popup-overlay" role="dialog" aria-modal="true" aria-labelledby="quiz-welcome-title" aria-describedby="quiz-welcome-description">
+  <div class="popup-content">
+
+    <div class="popup-body-scroll">
+      <div class="quiz-welcome-icon-row">
+        <div class="phishing-icon-circle">
+          <img src="images/phishing-icon.svg" alt="" width="44" height="44">
+        </div>
+      </div>
+
+      <h2 id="quiz-welcome-title">Welcome to the Phishing Awareness Quiz</h2>
+      <p id="quiz-welcome-description">Test how well you can spot phishing attempts, social engineering tricks, and online scams. This interactive quiz will challenge your knowledge and help you stay safe online.</p>
+
+      <h3>What to Expect</h3>
+      <ul>
+        <li>14 multiple-choice questions covering phishing emails, texts, phone calls, and general cybersecurity awareness.</li>
+        <li>Each question has four answer choices (A, B, C, D). Select one, then click <strong>Submit Answer</strong> to lock in your choice.</li>
+        <li>After submitting, you will immediately see whether you were correct or incorrect, along with the right answer highlighted.</li>
+        <li>You cannot go back to previous questions &mdash; each answer is final once submitted.</li>
+      </ul>
+
+      <h3>How Scoring Works</h3>
+      <p>You earn one point for each correct answer. At the end of the quiz you will receive a final score and feedback based on how you performed. Try to aim for a perfect 14 out of 14!</p>
+    </div>
+
+    <div class="popup-actions">
+      <button type="button" id="quiz-welcome-start-btn" class="btn-primary">Start Quiz</button>
+    </div>
+
+  </div>
+</div>
